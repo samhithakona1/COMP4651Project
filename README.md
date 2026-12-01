@@ -218,7 +218,8 @@ Streamlit, Plotly, matplotlib) through their public APIs.
   texts), which flatters any engine that caches.
 - **Regex extraction.** Skills, salary, modality, seniority and location come from hand-written patterns;
   they miss unusual phrasings and can misfire on ambiguous words despite context rules. Precision/recall
-  needs the 200-posting manual labelling (`results/labels/label_sample.csv`). Location covers a fixed list
+  on the 200-posting labelled sample (`results/labels/label_sample.csv`) is in `results/extraction_eval.json`
+  and `results/extraction_eval_per_skill.csv`. Location covers a fixed list
   of hubs plus a few countries.
 - **Salary coverage.** Few HN postings state pay before pay-transparency laws (2022+), so pay analyses for
   early years rest on small samples; medians with < 20 salaried postings are suppressed. Posted ranges are
