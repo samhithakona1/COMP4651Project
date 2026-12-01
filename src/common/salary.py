@@ -158,14 +158,12 @@ def _candidate(text: str, m: re.Match, header_end: int):
         lo, hi = min(a1, a2), max(a1, a2)
         if lo < hi / 5:             # "$140k - 2 weeks": second number is not a bound
             lo, hi = a1, a1
-        kind = "range"
+    elif _UP_TO.search(pre):
+        lo, hi = None, a1
+    elif post.startswith("+"):
+        lo, hi = a1, None
     else:
-        if _UP_TO.search(pre):
-            lo, hi, kind = None, a1, "upto"
-        elif post.startswith("+"):
-            lo, hi, kind = a1, None, "plus"
-        else:
-            lo, hi, kind = a1, a1, "single"
+        lo, hi = a1, a1
     factor = HOURS_PER_YEAR if hourly else 12 if monthly else 1
     lo = lo * factor if lo is not None else None
     hi = hi * factor if hi is not None else None

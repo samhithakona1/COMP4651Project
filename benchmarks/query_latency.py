@@ -20,7 +20,6 @@ import argparse
 import csv
 import datetime as dt
 import time
-from pathlib import Path
 
 from benchmarks.meta import run_metadata
 from benchmarks.synth import all_labels, scale_dirs

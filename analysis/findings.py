@@ -9,7 +9,6 @@ from __future__ import annotations
 import datetime as dt
 import itertools
 import json
-from collections import defaultdict
 
 import networkx as nx
 import numpy as np

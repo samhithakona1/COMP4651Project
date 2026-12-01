@@ -102,7 +102,7 @@ Airflow login: `AIRFLOW_ADMIN_USER` / `AIRFLOW_ADMIN_PASSWORD` from `.env`.
   (`regexp_replace`, `regexp_extract`, `rlike`). Salary parsing needs multi-candidate context logic and
   runs as a vectorised **pandas UDF**.
 - **Salary rules**: ranges and single values; a `k` on either bound applies to both (`$140-180k` →
-  140,000–180,000, the bug in the report's regex); hourly × 2080; monthly × 12; non-USD → NULL with the
+  140,000–180,000, fixing the regex in our earlier design report); hourly × 2080; monthly × 12; non-USD → NULL with the
   currency recorded (an explicit code such as `CAD` beats a bare `$`); funding / revenue / valuation /
   bonus / 401k contexts ignored; < $30k or > $1.2M → NULL with `salary_flag = out_of_range`. Bare
   `90-150k` is accepted only in the header line. 69 test cases in `tests/test_salary_parser.py`.
@@ -207,7 +207,7 @@ Streamlit, Plotly, matplotlib) through their public APIs.
 | `src/ingest/*` (http_base, hn_client, algolia_client, remotive_client, thread_finder, extract, backfill, quality_gate) | original |
 | `src/spark/*` (session, clean_parse, skills, cooccurrence, build_dims), `src/spark/taxonomy.json` | original |
 | `src/load/load_postgres.py`, `src/baseline/pandas_pipeline.py` | original |
-| `sql/01_schema.sql` | original, following the star schema described in the Group 21 report plus the §5 additions |
+| `sql/01_schema.sql` | original, following the star schema from our earlier design report plus the §5 additions |
 | `sql/02–04*.sql`, `sql/queries/*.sql`, `benchmarks/queries/*.sql` | original |
 | `analysis/*`, `benchmarks/*`, `app/*`, `tests/*` | original |
 | Chart colours (`app/style.py`, `analysis/make_figures.py`) | palette values from a validated categorical reference palette; chart code original |
