@@ -1,6 +1,6 @@
 # Tech Hiring Trends & Skill-Premium Analytics Platform
 
-COMP4651 (Cloud Computing and Big Data Systems), HKUST, Fall 2026 · Group 14 · track W1.
+COMP4651 (Cloud Computing and Big Data Systems), HKUST, Fall 2026 · Group 21 · track W1.
 
 An end-to-end pipeline over Hacker News “Ask HN: Who is hiring?” threads (2011 onwards) plus a
 Remotive remote-jobs snapshot, answering four questions:
