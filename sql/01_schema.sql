@@ -1,4 +1,4 @@
--- Origin: original (follows the star schema described in the Group 14 report, plus the §5 additions)
+-- Origin: original (follows the star schema described in the Group 21 report, plus the §5 additions)
 -- Idempotent: safe to re-run. Objects are created in the current search_path, so the benchmark
 -- can apply the same DDL to its own schemas (bench_*).
 

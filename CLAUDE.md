@@ -1,6 +1,6 @@
 # CLAUDE.md — Tech Hiring Trends & Skill-Premium Analytics Platform
 
-COMP4651 (Cloud Computing and Big Data Systems), HKUST, Fall 2026 · Group 14 · Wide project, track W1 (Data Analytics Platforms).
+COMP4651 (Cloud Computing and Big Data Systems), HKUST, Fall 2026 · Group 21 · Wide project, track W1 (Data Analytics Platforms).
 
 This file is the build spec for the whole codebase. Read it fully before writing code. Build in the milestone order at the bottom, and stop at the end of each milestone so the team can review it.
 

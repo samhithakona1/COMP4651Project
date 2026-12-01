@@ -15,11 +15,13 @@ from airflow.decorators import dag, task
 from airflow.operators.bash import BashOperator
 
 DEFAULT_ARGS = {
-    "owner": "group14",
+    "owner": "group21",
     "retries": 3,
     "retry_delay": dt.timedelta(minutes=1),
     "retry_exponential_backoff": True,
     "max_retry_delay": dt.timedelta(minutes=15),
+    # a hung API call or Spark job fails the attempt (and retries) instead of blocking the monthly run
+    "execution_timeout": dt.timedelta(hours=2),
 }
 
 

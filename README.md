@@ -207,7 +207,7 @@ Streamlit, Plotly, matplotlib) through their public APIs.
 | `src/ingest/*` (http_base, hn_client, algolia_client, remotive_client, thread_finder, extract, backfill, quality_gate) | original |
 | `src/spark/*` (session, clean_parse, skills, cooccurrence, build_dims), `src/spark/taxonomy.json` | original |
 | `src/load/load_postgres.py`, `src/baseline/pandas_pipeline.py` | original |
-| `sql/01_schema.sql` | original, following the star schema described in the Group 14 report plus the §5 additions |
+| `sql/01_schema.sql` | original, following the star schema described in the Group 21 report plus the §5 additions |
 | `sql/02–04*.sql`, `sql/queries/*.sql`, `benchmarks/queries/*.sql` | original |
 | `analysis/*`, `benchmarks/*`, `app/*`, `tests/*` | original |
 | Chart colours (`app/style.py`, `analysis/make_figures.py`) | palette values from a validated categorical reference palette; chart code original |

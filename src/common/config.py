@@ -32,7 +32,7 @@ SPARK_DRIVER_MEMORY = os.environ.get("SPARK_DRIVER_MEMORY", "2g")
 
 FIREBASE_RATE = float(os.environ.get("FIREBASE_RATE", "40"))
 ALGOLIA_RATE = float(os.environ.get("ALGOLIA_RATE", "10"))
-HTTP_CONTACT = os.environ.get("HTTP_CONTACT", "COMP4651 Group 14, HKUST")
+HTTP_CONTACT = os.environ.get("HTTP_CONTACT", "COMP4651 Group 21, HKUST")
 USER_AGENT = (
     "COMP4651-TechHiringAnalytics/1.0 "
     f"(academic course project; polite, cached, rate-limited; {HTTP_CONTACT})"
