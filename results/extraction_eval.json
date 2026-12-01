@@ -1,13 +1,13 @@
 {
-  "fn": 0,
-  "fp": 0,
+  "fn": 43,
+  "fp": 22,
   "labels_not_in_taxonomy": {},
-  "macro_precision": null,
-  "macro_recall": null,
-  "micro_precision": null,
-  "micro_recall": null,
-  "n_labelled": 0,
+  "macro_precision": 0.9170417769932333,
+  "macro_recall": 0.9104292221287341,
+  "micro_precision": 0.9652996845425867,
+  "micro_recall": 0.934351145038168,
+  "n_labelled": 200,
   "n_sample": 200,
-  "status": "awaiting_manual_labels",
-  "tp": 0
+  "status": "ok",
+  "tp": 612
 }
